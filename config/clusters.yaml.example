@@ -1,0 +1,40 @@
+clusters:
+  - name: prod-eu-west
+    resource_group: rg-aks-prod-eu-west
+    subscription_id: "your-subscription-id-here"
+    display_name: "Production EU West"
+    
+  - name: prod-us-east
+    resource_group: rg-aks-prod-us-east
+    subscription_id: "your-subscription-id-here"
+    display_name: "Production US East"
+    
+  - name: staging-eu-west
+    resource_group: rg-aks-staging-eu-west
+    subscription_id: "your-subscription-id-here"
+    display_name: "Staging EU West"
+    
+  - name: dev-eu-west
+    resource_group: rg-aks-dev-eu-west
+    subscription_id: "your-subscription-id-here"
+    display_name: "Development EU West"
+    
+  - name: prod-ap-south
+    resource_group: rg-aks-prod-ap-south
+    subscription_id: "your-subscription-id-here"
+    display_name: "Production Asia Pacific"
+    
+  - name: prod-us-west
+    resource_group: rg-aks-prod-us-west
+    subscription_id: "your-subscription-id-here"
+    display_name: "Production US West"
+    
+  - name: staging-us-east
+    resource_group: rg-aks-staging-us-east
+    subscription_id: "your-subscription-id-here"
+    display_name: "Staging US East"
+    
+  - name: dev-us-east
+    resource_group: rg-aks-dev-us-east
+    subscription_id: "your-subscription-id-here"
+    display_name: "Development US East"
